@@ -36,14 +36,17 @@ def statement(x):
     if x % 2:
         if x ** 3 != 27:
             x += 4
+            assignment = 1
         else:
             x /= 1.5
+            assignment = 2
     else:
         if x <= 10:
             x *= 2
+            assignment = 3
         else:
             x -= 2
-    
+            assignment = 4
     print( int(x), end='     ||   ')
     print("Assignment", assignment)
 
