@@ -41,8 +41,9 @@ def statement(x):
     else:
         if x <= 10:
             x *= 2
-       else:
+        else:
             x -= 2
+    
     print( int(x), end='     ||   ')
     print("Assignment", assignment)
 
