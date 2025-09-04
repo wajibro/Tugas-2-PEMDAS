@@ -32,34 +32,19 @@ def line():
         print("/", end='')
     print()
 
-def cekAssignment(x):
-    match x:
-        case 1:
-            print("Assignment 1")
-        case 2:
-            print("Assignment 2")
-        case 3:
-            print("Assignment 3")
-        case 4:
-            print("Assignment 4")
-
 def statement(x):
     if x % 2:
         if x ** 3 != 27:
             x += 4
-            assignment = 1
         else:
             x /= 1.5
-            assignment = 2
     else:
         if x <= 10:
             x *= 2
-            assignment = 3
-        else:
+       else:
             x -= 2
-            assignment = 4
     print( int(x), end='     ||   ')
-    cekAssignment(assignment)
+    print("Assignment", assignment)
 
 title(title1)
 
