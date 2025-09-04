@@ -48,7 +48,7 @@ def statement(x):
             x -= 2
             assignment = 4
     print( int(x), end='     ||   ')
-    print("#Assignment", assignment)
+    print("# Assignment", assignment)
 
 title(title1)
 
